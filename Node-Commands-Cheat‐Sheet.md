@@ -1,3 +1,9 @@
+### Print Information about your Node
+```
+/info
+```
+Gives you all the important information about the hosted node. Like: owner, time until deletion, UNID(Unique Node ID), And other information that might be useful to know during runtime. The information displayed by this command might change in the future depending on new implementations and changes later on.
+
 ### Whitelist
 Whitelist is enabled by default on all nodes, and it is recommended that this is kept this way to prevent unauthorized access to the chatroom. To whitelist a user on your new chatroom you can use the command: /whitelist ´client alias´
 EX:
@@ -58,3 +64,15 @@ Sends a message only to this specific client. Will show up as [NODE]: <Message>
 /blacklist <Alias>
 ```
 Blacklists and technically speaking "Bans" the client from the node.
+
+### Extend lifetime of node
+```
+/extend <Time in hours>
+```
+Extend the lifetime of your node. Will extend in full hours, floats are not accepted at this time.
+
+### Shorten lifetime of node
+```
+/shorten <Time in seconds>
+```
+Shorten the lifetime of your node. Mostly used in debugging to see if a setup for a node is fully functional, but can also find other use cases.
